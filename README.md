@@ -1,16 +1,20 @@
 ## Hi there 👋
+I am Robert Haerle — a hands-on software developer and architect with a real passion for clean architecture and clean code in backend services, whether hosted in the cloud or on-premises.  
 
-<!--
-**RobertHaerle/RobertHaerle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I enjoy breaking down complex problems into elegant and creative solutions.  
+Quality is non-negotiable for me: I rely on TDD and thrive in agile teams where collaboration drives the best results.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- **Languages:** C#, SQL, T-SQL, PL/SQL, and some VB dialects  
+- **Tools:** Git, Docker, CI/CD, Jira, Confluence, draw.io  
+- **Databases:** SQL Server, SQLite, PostgreSQL, Oracle, Cosmos DB  
+- **Communication:** REST, SignalR, RabbitMQ, Azure Service Bus, Apache Pulsar, gRPC  
+
+## 🚀 Projects
+
+- **[ChangeLetters](https://github.com/RobertHaerle/ChangeLetters)**  
+  A small tool for replacing unreadable characters in file names.  
+  - Language: C#  
+  - Focus: clean architecture, easy extensibility  
