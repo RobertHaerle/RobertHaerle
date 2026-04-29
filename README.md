@@ -10,7 +10,11 @@ Quality is non-negotiable for me: I rely on TDD and thrive in agile teams where 
 - **Languages:** C#, SQL, T-SQL, PL/SQL, and some VB dialects  
 - **Tools:** Git, Docker, CI/CD, Jira, Confluence, draw.io  
 - **Databases:** SQL Server, SQLite, PostgreSQL, Oracle, Cosmos DB  
-- **Communication:** REST, SignalR, RabbitMQ, Azure Service Bus, Apache Pulsar, gRPC  
+- **Communication:** REST, SignalR, RabbitMQ, Azure Service Bus, Apache Pulsar, gRPC
+
+## Certificates
+- Professional Scrum Developer PSDI (scrum.org)
+- Azure Developer Associate AZ-204 (microsoft.com)
 
 ## 🚀 Projects
 
